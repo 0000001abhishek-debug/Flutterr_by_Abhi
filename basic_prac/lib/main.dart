@@ -17,9 +17,3 @@ class MyApp extends StatelessWidget {
   }
 }
 
-git init
-git add .
-git commit -m "first commit"
-git remote add origin https://github.com/0000001abhishek-debug/Flutterr_by_Abhi.git
-git branch -M main
-git push -u origin main
